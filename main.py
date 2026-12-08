@@ -25,3 +25,12 @@ def about():
 def view_expenses():
     data = load_data()
     return data
+
+@app.get("/view/{expense_id}")
+def view_expenses_uniuqe(expense_id:str):
+    data = load_data()
+
+    if expense_id in data:
+        return data[expense_id]
+    else:
+        return 'Expense Not Found'

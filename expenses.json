@@ -1,103 +1,93 @@
 
-[
-  {
-    "id": 1,
-    "title": "Grocery Shopping",
-    "amount": 2500,
-    "category": "Food",
-    "type": "expense",
-    "date": "2026-12-01",
-    "payment_method": "Cash",
-    "description": "Monthly grocery shopping"
-  },
-  {
-    "id": 2,
-    "title": "Bus Ticket",
-    "amount": 100,
-    "category": "Transport",
-    "type": "expense",
-    "date": "2026-12-02",
-    "payment_method": "Cash",
-    "description": "Daily transportation"
-  },
-  {
-    "id": 3,
-    "title": "Freelance Project",
-    "amount": 15000,
-    "category": "Income",
-    "type": "income",
-    "date": "2026-12-03",
-    "payment_method": "Bank Transfer",
-    "description": "Website development payment"
-  },
-  {
-    "id": 4,
-    "title": "Internet Bill",
-    "amount": 1200,
-    "category": "Utilities",
-    "type": "expense",
-    "date": "2026-12-04",
-    "payment_method": "Mobile Banking",
-    "description": "Monthly internet bill"
-  },
-  {
-    "id": 5,
-    "title": "Restaurant Dinner",
-    "amount": 850,
-    "category": "Food",
-    "type": "expense",
-    "date": "2026-12-05",
-    "payment_method": "Card",
-    "description": "Dinner with friends"
-  },
-  {
-    "id": 6,
-    "title": "Monthly Salary",
-    "amount": 35000,
-    "category": "Income",
-    "type": "income",
-    "date": "2026-12-06",
-    "payment_method": "Bank Transfer",
-    "description": "Monthly salary"
-  },
-  {
-    "id": 7,
-    "title": "Electricity Bill",
-    "amount": 1800,
-    "category": "Utilities",
-    "type": "expense",
-    "date": "2026-12-07",
-    "payment_method": "Mobile Banking",
-    "description": "Monthly electricity bill"
-  },
-  {
-    "id": 8,
-    "title": "Programming Course",
-    "amount": 3000,
-    "category": "Education",
-    "type": "expense",
-    "date": "2026-12-07",
-    "payment_method": "Card",
-    "description": "Online Python course"
-  },
-  {
-    "id": 9,
-    "title": "Mobile Recharge",
-    "amount": 300,
-    "category": "Communication",
-    "type": "expense",
-    "date": "2026-12-08",
-    "payment_method": "Mobile Banking",
-    "description": "Mobile data and call recharge"
-  },
-  {
-    "id": 10,
-    "title": "Freelance Bonus",
-    "amount": 5000,
-    "category": "Income",
-    "type": "income",
-    "date": "2026-12-08",
-    "payment_method": "Bank Transfer",
-    "description": "Additional freelance earnings"
-  }
-]
+ {
+    "E001": {
+        "title": "Grocery Shopping",
+        "amount": 2500,
+        "category": "Food",
+        "type": "expense",
+        "date": "2026-12-01",
+        "payment_method": "Cash",
+        "description": "Monthly grocery shopping"
+    },
+    "E002": {
+        "title": "Bus Ticket",
+        "amount": 100,
+        "category": "Transport",
+        "type": "expense",
+        "date": "2026-12-02",
+        "payment_method": "Cash",
+        "description": "Daily transportation"
+    },
+    "E003": {
+        "title": "Freelance Project",
+        "amount": 15000,
+        "category": "Income",
+        "type": "income",
+        "date": "2026-12-03",
+        "payment_method": "Bank Transfer",
+        "description": "Website development payment"
+    },
+    "E004": {
+        "title": "Internet Bill",
+        "amount": 1200,
+        "category": "Utilities",
+        "type": "expense",
+        "date": "2026-12-04",
+        "payment_method": "Mobile Banking",
+        "description": "Monthly internet bill"
+    },
+    "E005": {
+        "title": "Restaurant Dinner",
+        "amount": 850,
+        "category": "Food",
+        "type": "expense",
+        "date": "2026-12-05",
+        "payment_method": "Card",
+        "description": "Dinner with friends"
+    },
+    "E006": {
+        "title": "Monthly Salary",
+        "amount": 35000,
+        "category": "Income",
+        "type": "income",
+        "date": "2026-12-06",
+        "payment_method": "Bank Transfer",
+        "description": "Monthly salary"
+    },
+    "E007": {
+        "title": "Electricity Bill",
+        "amount": 1800,
+        "category": "Utilities",
+        "type": "expense",
+        "date": "2026-12-07",
+        "payment_method": "Mobile Banking",
+        "description": "Monthly electricity bill"
+    },
+    "E008": {
+        "title": "Programming Course",
+        "amount": 3000,
+        "category": "Education",
+        "type": "expense",
+        "date": "2026-12-07",
+        "payment_method": "Card",
+        "description": "Online Python course"
+    },
+    "E009": {
+        "title": "Mobile Recharge",
+        "amount": 300,
+        "category": "Communication",
+        "type": "expense",
+        "date": "2026-12-08",
+        "payment_method": "Mobile Banking",
+        "description": "Mobile data and call recharge"
+    },
+    "E010": {
+        "title": "Freelance Bonus",
+        "amount": 5000,
+        "category": "Income",
+        "type": "income",
+        "date": "2026-12-08",
+        "payment_method": "Bank Transfer",
+        "description": "Additional freelance earnings"
+    }
+}
