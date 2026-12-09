@@ -1,5 +1,5 @@
 
-from fastapi import FastAPI
+from fastapi import FastAPI,HTTPException,Path
 import json
 
 app = FastAPI()
@@ -27,10 +27,18 @@ def view_expenses():
     return data
 
 @app.get("/view/{expense_id}")
-def view_expenses_uniuqe(expense_id:str):
+def view_expenses_uniuqe(expense_id:str=Path(...,description='ID of Expense',example='E001')):
     data = load_data()
 
     if expense_id in data:
         return data[expense_id]
     else:
-        return 'Expense Not Found'
+        raise HTTPException(status_code=404,detail='Expense not found')
+
+
+@app.get("/sort")
+def view_sorted_expenses(sorted_by:str):
+    data = load_data()
+    sorted_data = list(data.values())
+    sorted_data.sort(key=lambda x:x[sorted_by])
+    return sorted_data
