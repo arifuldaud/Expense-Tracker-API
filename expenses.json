@@ -1,14 +1,4 @@
-
- {
-    "E001": {
-        "title": "Grocery Shopping",
-        "amount": 2500,
-        "category": "Food",
-        "type": "expense",
-        "date": "2026-12-01",
-        "payment_method": "Cash",
-        "description": "Monthly grocery shopping"
-    },
+{
     "E002": {
         "title": "Bus Ticket",
         "amount": 100,
@@ -89,5 +79,23 @@
         "date": "2026-12-08",
         "payment_method": "Bank Transfer",
         "description": "Additional freelance earnings"
+    },
+    "E011": {
+        "title": "string",
+        "amount": 1.0,
+        "category": "string",
+        "type": "income",
+        "date": "2026-12-10",
+        "payment_method": "string",
+        "description": ""
+    },
+    "E012": {
+        "title": "string",
+        "amount": 1.0,
+        "category": "string",
+        "type": "income",
+        "date": "2026-12-10",
+        "payment_method": "string",
+        "description": ""
     }
 }
